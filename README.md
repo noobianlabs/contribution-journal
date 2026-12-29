@@ -13,6 +13,7 @@ Entries record real, checked opportunities and a practical next step. Research e
 
 ## Entries
 
+- [2026-12-29](entries/2026-12-29.md)
 - [2026-12-28](entries/2026-12-28.md)
 - [2026-12-27](entries/2026-12-27.md)
 - [2026-12-26](entries/2026-12-26.md)
